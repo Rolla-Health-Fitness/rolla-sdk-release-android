@@ -125,11 +125,11 @@
         {
           "name": "flutter_local_notifications_release-1.0-javadoc.jar",
           "url": "flutter_local_notifications_release-1.0-javadoc.jar",
-          "size": 417244,
-          "sha512": "faff0e33d18c9d72183b1cd1e4b6cafd90f99fa6e248748fdee348a975c62cdc76ef11269f3014bcd79b2f278b8dc2e346a16335a7f4c1b82603f921d2081287",
-          "sha256": "ddbfaf23deacb528e6205f8193564efa92c80cf84cfc0415c8fe90385ba5204b",
-          "sha1": "790b32267312336cbecb1aeeaaa2bccf3cf3fe5a",
-          "md5": "92f8c6fb62355315f3678a2fcbc9989a"
+          "size": 417238,
+          "sha512": "374253db99c0c0630f0fdd05fd5c650fcf818862da831ca6866f002d8db146b98f809eecb3766dd6ed83fd2bedbb684f0f70d0b7dc800d7fdb5747d3dd9f5e90",
+          "sha256": "91e1f00e2e854bc1f2e97fc6502870332cd66e6e626338208c2bdbfe98cd2f6d",
+          "sha1": "6222b317f01efb6121eca4327ead1e12a7e2cd5e",
+          "md5": "31433a532d1e0d032b41a62ac31910d3"
         }
       ]
     }

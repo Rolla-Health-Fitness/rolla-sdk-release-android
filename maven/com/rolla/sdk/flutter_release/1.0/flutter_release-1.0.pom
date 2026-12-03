@@ -103,12 +103,6 @@
       <scope>compile</scope>
     </dependency>
     <dependency>
-      <groupId>vn.hunghd.flutter.plugins.imagecropper</groupId>
-      <artifactId>image_cropper_release</artifactId>
-      <version>1.0</version>
-      <scope>compile</scope>
-    </dependency>
-    <dependency>
       <groupId>io.flutter.plugins.imagepicker</groupId>
       <artifactId>image_picker_android_release</artifactId>
       <version>1.0</version>

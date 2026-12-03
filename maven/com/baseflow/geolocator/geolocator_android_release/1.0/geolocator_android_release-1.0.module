@@ -118,11 +118,11 @@
         {
           "name": "geolocator_android_release-1.0-javadoc.jar",
           "url": "geolocator_android_release-1.0-javadoc.jar",
-          "size": 389569,
-          "sha512": "006985abaf386c828299215075812c2e2d814ec8395bcece4d9412cc3c6bc8667a382e52bfc88952a447dc8b03bee6bd1312d5f325c319213da36a4bfb8fff5f",
-          "sha256": "3800650f305b2d9f4a77ac6c70998604bdadd9caf3c6feb1592431b041a9e1a7",
-          "sha1": "1456a3347d8328ccbcf676b1ff3ea956adb500ae",
-          "md5": "1549060e5a469ca86e0a130e0fb512b7"
+          "size": 389559,
+          "sha512": "c8598fbe71ae028ae396688e742a24ecf1f737a4fcd50d79410d937859c04c8a67824fdba035e205ec6578d9368993be38418be55a34d473945a5f8010746e14",
+          "sha256": "28e5c81efaa600818e0ce5379d90111777f0d15d9baee568b3d6e1a6a804f29e",
+          "sha1": "4a6b9f00f9e8488e37a6ebd0523c10f372bf9886",
+          "md5": "5b5220cb17dd649e9088523d51480666"
         }
       ]
     }

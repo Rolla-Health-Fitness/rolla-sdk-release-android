@@ -129,13 +129,6 @@
           }
         },
         {
-          "group": "vn.hunghd.flutter.plugins.imagecropper",
-          "module": "image_cropper_release",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
           "group": "io.flutter.plugins.imagepicker",
           "module": "image_picker_android_release",
           "version": {
@@ -224,11 +217,11 @@
         {
           "name": "flutter_release-1.0.aar",
           "url": "flutter_release-1.0.aar",
-          "size": 25548467,
-          "sha512": "8c083ffb0f227d5a4c700891ce58a10437cb81def7c661445ba2c00066eb8c38521b17386eee766466faf3ab1a997a0e4a93b407a704d68e5ea1420a5a79b046",
-          "sha256": "0c6e9a068adfb3dbbbd04427ae13a286440cf2cee7c3a34623b9e8590a5896e0",
-          "sha1": "74e0fc5c5ff2203a3e9bbad3920b1215b749a6f0",
-          "md5": "d80b50f3f46cef88f4acad55e9aa44b7"
+          "size": 31400975,
+          "sha512": "068d58cc5e4365ca81c6f77d59243e6aa082262ff5c7a96add9795c43be668640b69b966a5e710e414b50e8ec6a1c34c1393af5549ab325a59ec74a9e161c685",
+          "sha256": "5ad170651d3c31337b06282c6bc00d9bb3cadd3f1137b616595c0e42a6ab72a3",
+          "sha1": "fda17f789779e70f76bc33a0d74b4f8c24f4ac6a",
+          "md5": "ae7394204290cee73e7bf99b2eba083a"
         }
       ]
     },
@@ -347,13 +340,6 @@
           }
         },
         {
-          "group": "vn.hunghd.flutter.plugins.imagecropper",
-          "module": "image_cropper_release",
-          "version": {
-            "requires": "1.0"
-          }
-        },
-        {
           "group": "io.flutter.plugins.imagepicker",
           "module": "image_picker_android_release",
           "version": {
@@ -442,11 +428,11 @@
         {
           "name": "flutter_release-1.0.aar",
           "url": "flutter_release-1.0.aar",
-          "size": 25548467,
-          "sha512": "8c083ffb0f227d5a4c700891ce58a10437cb81def7c661445ba2c00066eb8c38521b17386eee766466faf3ab1a997a0e4a93b407a704d68e5ea1420a5a79b046",
-          "sha256": "0c6e9a068adfb3dbbbd04427ae13a286440cf2cee7c3a34623b9e8590a5896e0",
-          "sha1": "74e0fc5c5ff2203a3e9bbad3920b1215b749a6f0",
-          "md5": "d80b50f3f46cef88f4acad55e9aa44b7"
+          "size": 31400975,
+          "sha512": "068d58cc5e4365ca81c6f77d59243e6aa082262ff5c7a96add9795c43be668640b69b966a5e710e414b50e8ec6a1c34c1393af5549ab325a59ec74a9e161c685",
+          "sha256": "5ad170651d3c31337b06282c6bc00d9bb3cadd3f1137b616595c0e42a6ab72a3",
+          "sha1": "fda17f789779e70f76bc33a0d74b4f8c24f4ac6a",
+          "md5": "ae7394204290cee73e7bf99b2eba083a"
         }
       ]
     },
@@ -462,11 +448,11 @@
         {
           "name": "flutter_release-1.0-sources.jar",
           "url": "flutter_release-1.0-sources.jar",
-          "size": 1793,
-          "sha512": "c14a7fef1282e50aafd912ca95428f850b894b56e908ff342ec6a85d6bcb2ef7898d754292087c4024248bafd3fef827c13dc554927653d371d57e6628fab7ef",
-          "sha256": "df8b39741a92a11c56005293e18b9d3de93b0f913f3addac09955f2c10afe622",
-          "sha1": "75fb8725a4efb30e1b76936d6f7ad842768dc103",
-          "md5": "bc2bb2efc7fe568d71ceb39c3ad115b8"
+          "size": 1762,
+          "sha512": "1cf1eda65eda5f71d72cb0e17f0562b1e6d630aac360d60ba4407aecfb84dcfeae4b2f4eefa73cfae62010a099e82a1ed87334f3825f5e60f9b4bd24d339e890",
+          "sha256": "a4343cdf3eb1173b575e9a3ed219b8740cc87a8f613817848a07336df7c7743d",
+          "sha1": "9661a36f234406d4d69972d2a6bf596ea69d5ed6",
+          "md5": "e008b4f6ccf7e3724cc3e94d51fb5e75"
         }
       ]
     },
