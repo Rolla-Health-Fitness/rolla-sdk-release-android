@@ -104,11 +104,11 @@
         {
           "name": "jni_release-1.0-javadoc.jar",
           "url": "jni_release-1.0-javadoc.jar",
-          "size": 283163,
-          "sha512": "a68ffa0c928e1ad7114f4436c145799c498be8c9036813a55bbc3ddc91ae079d4892f75935935f4d96bd9fcfe94dd0c2af9f06a20e4a8917f5814742a75f6073",
-          "sha256": "b653e2ede5bdf87dedd02281cdb5f70f77c48757438b1ab180f04d27dae4b97f",
-          "sha1": "209c577645c199843901e09c54f197f7fd8e0743",
-          "md5": "cf5e4331342d66eca70fa9f2bfaf5d6d"
+          "size": 283174,
+          "sha512": "727310e74f96c30d32c7cc51e9f22f9f276275dd894511d6f91827e14f91e668e332bd3312e66b83504ad416ce813caa016822131790d50fdd3f156f192c5bfb",
+          "sha256": "a7f0f54615d79afe9e3bf23365b6fabcfa458db62985f0838616723f7474344d",
+          "sha1": "c42d4e8a174aef8966542672e6efae7e662cd0fb",
+          "md5": "e84f5a8ac92ae2171f0bb65df7d410ea"
         }
       ]
     }
